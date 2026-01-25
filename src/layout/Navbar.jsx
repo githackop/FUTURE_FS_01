@@ -7,7 +7,8 @@ const navLinks = [
         {href:"#skills",label:"Skills"},
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
-  { href: "#contactme", label: "Contact" },
+  {href:"#contact",label:"Contacts"}
+
 ];
 
 export const Navbar = () => {
