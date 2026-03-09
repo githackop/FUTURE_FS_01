@@ -1,24 +1,62 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
+    
+      {
+      title: "Worthy Waste",
+      description:
+        "A web application that connects NGOs with people having surplus food. Edible food is redirected to those in need, while inedible food is connected to vermicomposters to promote sustainable waste management.",
+      image: "/projects/worthy.jpeg",
+      tags: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB"],
+      link: "#",
+      github: "https://github.com/githackop/Worthywaste.git",
+    },
+
+    {
+      title: "Cartify",
+      description: "Built an AI-powered website generator using Gemini API that converts user prompts into functional HTML webpages.Integrated Monaco Editor to enable real-time code editing with instant live preview.Implemented HTML export and new-tab preview features for quick testing and deployment of generated ,websites",
+       image: "/projects/ekart.jpeg",
+      tags: ["React", "Tailwind CSS", "Shadcn UI", "API's","MongoDB","Node.js","Express.js"],
+      link: "#",
+      github: "https://github.com/githackop/Cartify.git",
+    },
+    {
+      title: "WebBuilder",
+      description: "Built an AI-powered website generator using Gemini API that converts user prompts into functional HTML webpages.Integrated Monaco Editor to enable real-time code editing with instant live preview.Implemented HTML export and new-tab preview features for quick testing and deployment of generated ,websites",
+       image: "/projects/webbuilder.jpeg",
+      tags: ["React", "Tailwind CSS", "Shadcn UI", "API's"],
+      link: "#",
+      github: "https://github.com/githackop/WebsiteBuilder.git",
+    },
+    
+    {
+      title: "Power House",
+      description:"A high-energy fitness website designed to attract new members, showcase programs & trainers, provide diet and workout guidance, and encourage memberships or free trial bookings.",
+      image: "/projects/gym.jpeg",
+      tags: [ "Tailwind CSS", "React"],
+      link: "#",
+      github: "https://github.com/githackop/FUTURE_FS_03.git",
+    },
     {
       title: "Weather Application",
       description:
         "A responsive weather application built using React that fetches real-time weather data from a public API. Users can search for cities and view current weather conditions with a clean UI.",
-      image: "/projects/project1.png",
+      image: "/projects/weather.jpeg",
       tags: ["React", "CSS", "API"],
       link: "#",
-      github: "#",
+      github: "https://github.com/githackop/weather-app.git",
     },
+    
     {
       title: "Todo Application",
       description:
         "A simple and efficient Todo application built using React that allows users to add, delete, and manage daily tasks while practicing state management and component-based architecture.",
       image: "/projects/project2.png",
-      tags: ["React", "CSS"],
+      tags: ["React", "Tailwind CSS"],
       link: "#",
-      github: "#",
+      github: "https://github.com/githackop/todo-app.git",
     },
+        
     {
       title: "Caption Generator",
       description:
@@ -26,17 +64,9 @@ const projects = [
       image: "/projects/project3.png",
       tags: ["HTML", "CSS", "JavaScript"],
       link: "#",
-      github: "#",
+      github: "https://github.com/githackop/CaptionGenerator.git",
     },
-    {
-      title: "Worthy Waste",
-      description:
-        "A web application that connects NGOs with people having surplus food. Edible food is redirected to those in need, while inedible food is connected to vermicomposters to promote sustainable waste management.",
-      image: "/projects/project4.png",
-      tags: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB"],
-      link: "#",
-      github: "#",
-    },
+    
   ];
   
 export const Projects = () => {

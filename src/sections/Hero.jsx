@@ -17,10 +17,12 @@ const skills = [
   "CSS",
   "Express.js",
   "MongoDB",
+  "PostgreSQL",
   "Tailwind CSS",
   "Postman",
   "Git",
   "GitHub",
+  "Python",
 ];
 
 export const Hero = () => {
@@ -91,7 +93,7 @@ export const Hero = () => {
               </a>
               <AnimatedBorderButton>
                 <Download className="w-5 h-5" />
-                Download CV
+                <a href="https://drive.google.com/file/d/18BFA-xIfhJLz_8T4T-CmBaqmFace0Sox/view?usp=drive_link" target="blank">Download CV</a>
               </AnimatedBorderButton>
             </div>
 
